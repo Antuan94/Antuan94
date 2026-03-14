@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hola, soy [Antonio]
 
-<!--
-**Antuan94/Antuan94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Desarrollo de Aplicaciones Web (DAW)  
+💻 Apasionado por la programación y la tecnología  
+🚀 Aprendiendo HTML, CSS, JavaScript y bases de datos  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Sobre mí
+
+- 📍 Vivo en España
+- 📚 Estudiando Desarrollo de Aplicaciones Web
+- 🧠 Aprendiendo cada día sobre programación
+- 💪 Interesado también en el fitness y la mejora personal
+
+---
+
+## 🚀 Tecnologías que estoy aprendiendo
+
+- HTML
+- CSS
+- JavaScript
+- Git y GitHub
+- SQL
+
+---
+
+## 📊 Estadísticas de GitHub
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TUUSUARIO&show_icons=true&theme=tokyonight)
+
+---
+
+## 📫 Contacto
+
+- GitHub: https://github.com/Antuan94
